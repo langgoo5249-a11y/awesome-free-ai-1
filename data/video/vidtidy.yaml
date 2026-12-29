@@ -4,7 +4,7 @@ category: video
 url: https://vidtidy.cn
 signup_url: https://vidtidy.cn
 summary: AI video and photo cleanup tools with 50 free credits on signup.
-free_type: credits
+free_type: trial
 limits: "50 free signup credits (1 credit ≈ ¥0.01; subtitle removal 60 credits/min, min 30); 1 free cloud AI-detection recheck per day"
 access: [web]
 requires:
