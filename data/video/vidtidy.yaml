@@ -1,0 +1,25 @@
+id: vidtidy
+name: VidTidy
+category: video
+url: https://vidtidy.cn
+signup_url: https://vidtidy.cn
+summary: AI cleanup for your own videos and photos with 50 free credits on signup.
+free_type: credits
+limits: 50 free credits on signup; 1 free AI-detection check per day for logged-in users
+access: [web]
+requires:
+  account: true
+  credit_card: false
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+status: unverified
+last_verified: null
+added: 2026-12-29
+evidence:
+  - url: https://vidtidy.cn
+    quote: "50 free credits on signup"
+    checked: 2026-12-29
