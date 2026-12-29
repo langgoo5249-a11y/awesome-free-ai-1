@@ -13,7 +13,7 @@ requires:
   phone: false
 commercial_use: null
 tos: ok
-data_use: "Local uploads auto-delete after ~6h at the AI processor; outputs after 2h; personal info not sold or shared except for service providers."
+data_use: null
 ninerouterx_id: null
 affiliation: none
 status: unverified
